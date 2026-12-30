@@ -1,0 +1,9 @@
+app/build/test-results/testDebugUnitTest/TEST-dev.briefly.CursorTest.xml 3 0 0
+dev.briefly.CursorTest rejectsMissingBody 0.01
+dev.briefly.CursorTest acceptsBothDirectionsAndEnd 0.0
+dev.briefly.CursorTest rejectsOverlapWrongOrderAndOversizedPages 0.007
+app/build/outputs/androidTest-results/connected/debug/TEST-Pixel_9a(AVD) - 16-_app-.xml 4 0 0
+dev.briefly.JourneyTest bookmarkRoundTrip 4.234
+dev.briefly.StorageTest diskReopen 0.322
+dev.briefly.StorageTest interruptedCatchUpAndConcurrentReplay 0.031
+dev.briefly.StorageTest pagination 0.033

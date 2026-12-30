@@ -1,0 +1,27 @@
+Performing Streamed Install
+Success
+Starting: Intent { cmp=dev.briefly/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: dev.briefly/.MainActivity
+TotalTime: 1888
+WaitTime: 1895
+Complete
+online (18, 18, 18, 1)
+Starting: Intent { cmp=dev.briefly/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: dev.briefly/.MainActivity
+TotalTime: 1210
+WaitTime: 1212
+Complete
+offline identical body 240 (18, 18, 18, 1) worker (0,)
+background recovery seconds 2.66 (19, 19, 19, 1)
+Starting: Intent { cmp=dev.briefly/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: dev.briefly/.MainActivity
+TotalTime: 1527
+WaitTime: 1539
+Complete
+replay (19, 19, 19, 1)
