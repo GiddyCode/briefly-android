@@ -36,3 +36,6 @@ The development wire accepts only local synthetic use. The feed assumes immutabl
 
 ## Hosted verification · 30 December 2026
 [GitHub Actions](https://github.com/GiddyCode/briefly-android/actions/runs/52767669602) passed the debug build, JVM tests, lint and connected Android tests on the API 35 emulator. The separate airplane-mode recovery check above ran locally.
+
+## Pocket Press · 30 December 2026 · PASS
+The earlier results above describe the original build. Repeated the TESTING.md sequence on a fresh API 36 emulator. Debug build, six JVM tests (including three ArtworkTest cases), four connected tests and lint passed with 15 warnings. Restored the original Saved empty-state sentence after JourneyTest detected a copy regression. No test was relaxed. All ten gate criteria remain satisfied. The [run log](evidence/pocket-press.txt) shows identical text after offline restart, 3.43 s to observe recovery and 19 distinct rows with one bookmark after replay. Inspected feed, saved and offline PNGs for the shared ferry print. Physical accessibility and comprehension remain untested.

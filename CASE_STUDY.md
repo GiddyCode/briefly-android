@@ -15,3 +15,6 @@ Three JVM tests cover response validation. Four Android tests cover Room, paging
 
 ## Boundaries
 The exercise demonstrates Kotlin concurrency, native lifecycle handling, local persistence and reproducible device testing under controlled conditions. Loopback and an emulator cannot predict field latency or vendor battery restrictions. A real publisher would need an HTTPS feed and a revision protocol. Storage eviction would also need durable cursor state to avoid gaps. See [measurements](PERFORMANCE.md) and [decisions](ARCHITECTURE.md).
+
+## Designing the reading experience
+The most important distinction in Briefly is between “I can read this offline” and “I want to find this again.” The first is automatic. The second is a reader’s choice. I made availability explicit above the feed and gave saved stories folded paper corners. The article keeps its illustration when opened, while the bottom navigation disappears to leave room for reading. [Design decisions and trade-offs](DESIGN.md).

@@ -7,3 +7,5 @@ Run checks/device.py as described in TESTING.md. First successful run on a dispo
 The host monotonic timer started immediately before disabling airplane mode and ended on observing WorkManager SUCCEEDED. The 2.66 s sample includes networking commands, scheduling and approximately one-second polling. The app was backgrounded, with 18 rows and one bookmark before reconnect and 19 rows with the same bookmark afterward. See evidence/device-run-1.txt. There was no controlled baseline or physical-device benchmark.
 
 A second clean run recorded 2,583 / 1,136 / 1,191 ms in the same launch order and 2.69 s to observe background completion. See evidence/clean-run.txt. Two trials are descriptive only.
+
+Pocket Press rerun (same protocol, API 36) recorded 4,025 / 2,183 / 2,997 ms cold launches and 3.43 s to observe recovery. Debug APK increased from approximately 9.9 to 16 MiB with bundled artwork. No controlled startup comparison.

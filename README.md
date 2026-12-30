@@ -7,6 +7,11 @@ A native Android reader for a fictional city news desk. Scroll for earlier stori
 
 Gideon Ogbonna · [Portfolio case study](https://gideonogbonna.dev/projects/briefly/) · [GitHub](https://github.com/GiddyCode)
 
+## Pocket Press
+A small illustrated newspaper for a patchy connection. The front page gives one story room to breathe. The same print follows a story into the reading view and the collection. Folded corners mean bookmarked. Every displayed story is already available offline.
+
+The APK includes 31 AI-generated editorial illustrations and a bird mascot. The app chooses art locally by edition, headline or category. No image service or API key is involved. [Design rationale and trade-offs](DESIGN.md).
+
 ## Try it
 Use JDK 17, Python 3.9+, Android SDK 35 with build tools 35.0.0, platform-tools and an Android emulator (API 26+). Set ANDROID_HOME and put platform-tools on PATH. Gradle needs access to Google Maven and Maven Central. No keys or accounts.
 
@@ -34,6 +39,6 @@ With the server running, use `./gradlew testDebugUnitTest lintDebug connectedDeb
 Backlog: support corrected articles, define cache eviction that preserves bookmarks, test larger data sets and additional Android versions. No open-source license has been selected.
 
 ## Emulator captures and portfolio
-<img src="evidence/feed.png" width="260" alt="Latest city stories"> <img src="evidence/offline.png" width="260" alt="Saved ferry story open in airplane mode">
+<img src="evidence/feed.png" width="225" alt="Latest city stories"> <img src="evidence/offline.png" width="225" alt="Saved ferry story open in airplane mode"> <img src="evidence/saved.png" width="225" alt="Folded corner on a saved story">
 
 [Case study](CASE_STUDY.md) · [Performance](PERFORMANCE.md)

@@ -23,3 +23,5 @@ The final script targets a 1080×2424 Pixel 9a emulator. It toggles airplane mod
 4. Also check rotation, large system font and TalkBack focus and button names on target hardware. These supplemental checks are separate from the execution gate.
 
 See EXECUTION_GATE_REPORT.md for observed outcomes. Generated local reports live under app/build/reports.
+
+ArtworkTest checks editorial overrides, word matching and deterministic fallback variation. The device check also captures work/saved.png while disconnected. Compare the lead print across all three captures before updating public evidence.

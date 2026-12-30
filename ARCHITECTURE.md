@@ -21,3 +21,6 @@ Offset pagination can skip stories when a new headline appears. GET /stories ret
 
 ## ADR 3 · Schedule persistent catch-up
 A UI connectivity callback dies with the process. Schedule unique connected work on process creation plus a 15-minute periodic fallback. WorkManager controls timing and retry backoff. If initial work already succeeded before disconnection, a subsequent update may wait for periodic work or relaunch. Force-stopped apps require reopening. Work requests and foreground paging can both check the head, but the second reads the latest committed cursor. No continuously running service.
+
+## ADR 4 · Local editorial illustrations
+Artwork.kt resolves drawable IDs from the immutable Room story. This keeps the same art across surfaces without image downloads or schema changes. Bundling increases APK size and limits variety. A future editable wire would need explicit versioned art IDs for long-term stability.

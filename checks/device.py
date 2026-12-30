@@ -99,6 +99,8 @@ try:
     shell('am', 'force-stop', pkg)
     print(launch())
     click('Saved')
+    wait_for(lambda: find(title))
+    Path('work/saved.png').write_bytes(adb('exec-out', 'screencap', '-p'))
     click(title)
     assert wait_for(lambda: find('permanent timetable'))['text'] == body
     print('offline identical body', len(body), snapshot(), 'worker', job())
