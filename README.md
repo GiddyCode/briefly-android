@@ -1,10 +1,11 @@
 # Briefly
+[![Android CI](https://github.com/GiddyCode/briefly-android/actions/workflows/android.yml/badge.svg)](https://github.com/GiddyCode/briefly-android/actions/workflows/android.yml)
 ![Android API 26+](https://img.shields.io/badge/Android-26%2B-00665C)
 ![Kotlin 2.1.20](https://img.shields.io/badge/Kotlin-2.1.20-553399)
 
 A native Android reader for a fictional city news desk. Scroll for earlier stories, open the full text and save a favourite. Every downloaded story lives in Room, including stories you never bookmarked. The Saved tab filters that same collection.
 
-Gideon Ogbonna · [Portfolio](https://gideonogbonna.dev) · [GitHub](https://github.com/GiddyCode)
+Gideon Ogbonna · [Portfolio case study](https://gideonogbonna.dev/projects/briefly/) · [GitHub](https://github.com/GiddyCode)
 
 ## Try it
 Use JDK 17, Python 3.9+, Android SDK 35 with build tools 35.0.0, platform-tools and an Android emulator (API 26+). Set ANDROID_HOME and put platform-tools on PATH. Gradle needs access to Google Maven and Maven Central. No keys or accounts.

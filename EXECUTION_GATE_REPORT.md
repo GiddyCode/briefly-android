@@ -1,5 +1,5 @@
 # Briefly · COMPLETE
-29 December 2026 · Local Android 16 / API 36 Pixel 9a arm64 emulator, 1080×2424, macOS arm64, JDK 17, Gradle 8.12, SDK 35. Synthetic local news, real Android networking, Room and WorkManager. No physical-device or hosted CI claim.
+29 December 2026 · Local Android 16 / API 36 Pixel 9a arm64 emulator, 1080×2424, macOS arm64, JDK 17, Gradle 8.12, SDK 35. Synthetic local news, real Android networking, Room and WorkManager. No physical-device claim.
 
 ## Reproduction
 Use a fresh emulator, JDK 17 and the SDK setup in README. Start python3 wire.py in its own terminal. Ensure work/publish is absent. Substitute the serial printed by adb devices.
@@ -32,4 +32,7 @@ Three JVM and four instrumented tests, zero failures, errors or skips. Two devic
 
 Resolved during verification: ambiguous Query import, missing edge-to-edge import, concurrent build output interference, missing network configuration attributes and a cold list positioning defect. Clean sequential verification used the generated Gradle dependency lock. No known unresolved gate defect or blocked mandatory check. Lint reported [zero errors and 15 warnings](evidence/lint.txt) about target API, dependency versions and backup policy. Gradle reports deprecated features ahead of version 9.
 
-The development wire accepts only local synthetic use. The feed assumes immutable articles. Android controls background timing. The periodic fallback was not separately observed over a full interval. No release signing, hosted Actions run, physical phone, TalkBack or large-font validation. Recommended next check is TESTING.md on a physical phone with battery restrictions and accessibility enabled before recording a portfolio demo.
+The development wire accepts only local synthetic use. The feed assumes immutable articles. Android controls background timing. The periodic fallback was not separately observed over a full interval. No release signing, physical phone, TalkBack or large-font validation. Recommended next check is TESTING.md on a physical phone with battery restrictions and accessibility enabled before recording a portfolio demo.
+
+## Hosted verification · 30 December 2026
+[GitHub Actions](https://github.com/GiddyCode/briefly-android/actions/runs/52767669602) passed the debug build, JVM tests, lint and connected Android tests on the API 35 emulator. The separate airplane-mode recovery check above ran locally.
